@@ -31,7 +31,7 @@
 2. **克隆到本地**
 
 ```bash
-git clone https://github.com/your-username/Vision.git
+git clone https://github.com/AoTian233/Vision.git
 cd Vision
 ```
 

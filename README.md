@@ -27,7 +27,7 @@
 1. **克隆项目**
 
 ```bash
-git clone https://github.com/your-username/Vision.git
+git clone https://github.com/AoTian233/Vision.git
 cd Vision
 ```
 
@@ -64,7 +64,7 @@ CREATE DATABASE vision CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 1. **克隆项目**
 
 ```bash
-git clone https://github.com/your-username/Vision.git
+git clone https://github.com/AoTian233/Vision.git
 cd Vision
 ```
 

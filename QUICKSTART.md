@@ -13,7 +13,7 @@
 1. **下载项目**
 
 ```bash
-git clone https://github.com/your-username/Vision.git
+git clone https://github.com/AoTian233/Vision.git
 cd Vision
 ```
 
@@ -98,8 +98,8 @@ UPDATE admins SET password = '$2y$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68L
 
 ## 💬 获取帮助
 
-- [提交 Issue](https://github.com/your-username/Vision/issues)
-- [查看文档](https://github.com/your-username/Vision/wiki)
+- [提交 Issue](https://github.com/AoTian233/Vision/issues)
+- [查看文档](https://github.com/AoTian233/Vision/wiki)
 
 ## ⭐ 支持项目
 
