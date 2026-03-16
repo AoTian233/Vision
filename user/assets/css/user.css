@@ -1,0 +1,90 @@
+/**
+ * 用户端自定义样式
+ */
+
+/* 统计卡片 */
+.stat-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 快捷入口 */
+.quick-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem;
+    border-radius: 0.5rem;
+    background: #fff;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+}
+
+.quick-action:hover {
+    background: #f8f9fa;
+    transform: translateY(-2px);
+    color: inherit;
+}
+
+.quick-action-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+}
+
+.quick-action-title {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* 邀请码复制 */
+.invite-code-box {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    color: #fff;
+}
+
+.invite-code-box .code {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-family: monospace;
+}
+
+/* 余额卡片 */
+.balance-card {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    color: #fff;
+}
+
+.balance-card .balance-amount {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* 积分卡片 */
+.points-card {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    color: #fff;
+}
+
+.points-card .points-amount {
+    font-size: 2rem;
+    font-weight: 700;
+}

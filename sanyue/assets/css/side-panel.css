@@ -1,0 +1,204 @@
+/**
+ * 侧边面板样式
+ */
+.side-panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1050;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s linear 0.3s, opacity 0.3s ease;
+}
+
+.side-panel.open {
+    visibility: visible;
+    opacity: 1;
+    transition-delay: 0s;
+}
+
+.side-panel-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.side-panel.open .side-panel-backdrop {
+    opacity: 1;
+}
+
+.side-panel-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    background: #fff;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.15);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+}
+
+.side-panel.open .side-panel-container {
+    transform: translateX(0);
+}
+
+.side-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid #e4e7ed;
+    background: #f8f9fa;
+    flex-shrink: 0;
+}
+
+.side-panel-title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #343a40;
+}
+
+.side-panel-close {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 0.25rem;
+    line-height: 1;
+    transition: color 0.15s ease;
+}
+
+.side-panel-close:hover {
+    color: #343a40;
+}
+
+.side-panel-body {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 1.25rem;
+    background: #fff;
+}
+
+/* 表单样式优化 */
+.side-panel-body .form-group {
+    margin-bottom: 1rem;
+}
+
+.side-panel-body .form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+/* 底部按钮区域 */
+.side-panel-footer {
+    padding: 1rem 1.25rem;
+    border-top: 1px solid #e4e7ed;
+    background: #f8f9fa;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+/* 响应式 */
+@media (max-width: 576px) {
+    .side-panel-container {
+        width: 100% !important;
+    }
+}
+
+/* ========================================
+   OneUI 深色模式 (html.dark)
+   ======================================== */
+html.dark .side-panel-container {
+    background: #1e293b;
+    box-shadow: -2px 0 12px rgba(0, 0, 0, 0.4);
+}
+
+html.dark .side-panel-header {
+    background: #0f172a;
+    border-color: #334155;
+}
+
+html.dark .side-panel-body {
+    background: #1e293b;
+}
+
+html.dark .side-panel-footer {
+    background: #0f172a;
+    border-color: #334155;
+}
+
+html.dark .side-panel-title {
+    color: #f1f5f9;
+}
+
+html.dark .side-panel-close {
+    color: #94a3b8;
+}
+
+html.dark .side-panel-close:hover {
+    color: #f1f5f9;
+}
+
+/* 深色模式表单控件 */
+html.dark .side-panel-body .form-control,
+html.dark .side-panel-body .form-select {
+    background-color: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+html.dark .side-panel-body .form-control:focus,
+html.dark .side-panel-body .form-select:focus {
+    background-color: #1e293b;
+    border-color: #475569;
+    color: #f1f5f9;
+    box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.25);
+}
+
+html.dark .side-panel-body .form-control[readonly] {
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #94a3b8;
+}
+
+html.dark .side-panel-body .form-label {
+    color: #cbd5e1;
+}
+
+html.dark .side-panel-body .form-control::placeholder {
+    color: #64748b;
+}
+
+html.dark .side-panel-body .text-muted {
+    color: #94a3b8 !important;
+}
+
+html.dark .side-panel-body .text-danger {
+    color: #f87171 !important;
+}
+
+/* 深色模式加载状态 */
+html.dark .side-panel-body .spinner-border {
+    color: #818cf8;
+}
+
+/* 深色模式警告框 */
+html.dark .side-panel-body .alert-danger {
+    background-color: rgba(239, 68, 68, 0.15);
+    border-color: rgba(239, 68, 68, 0.3);
+    color: #fca5a5;
+}

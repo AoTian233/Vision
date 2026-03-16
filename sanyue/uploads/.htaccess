@@ -1,0 +1,8 @@
+# 禁止执行PHP文件
+<FilesMatch "\.php$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# 禁止目录浏览
+Options -Indexes

@@ -1,0 +1,151 @@
+/* 用户端公共侧边栏样式 */
+
+/* 侧边栏链接 */
+.sidebar-link {
+    position: relative;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    margin: 4px 12px;
+}
+
+.sidebar-link:hover {
+    background-color: #f3f4f6;
+    color: #2563eb;
+}
+
+.sidebar-link.active {
+    background-color: #eff6ff;
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.sidebar-link.active::before {
+    content: '';
+    position: absolute;
+    left: -12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 20px;
+    background-color: #2563eb;
+    border-radius: 0 4px 4px 0;
+}
+
+/* 隐藏滚动条 */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* 自定义滚动条 */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* 侧边栏折叠样式 */
+#sidebar {
+    transition: width 0.3s ease;
+}
+
+#sidebar.collapsed {
+    width: 72px;
+}
+
+#sidebar.collapsed .sidebar-text {
+    display: none;
+}
+
+#sidebar.collapsed .sidebar-link {
+    margin: 4px 8px;
+    justify-content: center;
+}
+
+#sidebar.collapsed .sidebar-link .w-5 {
+    width: auto;
+}
+
+#sidebar.collapsed .menu-title {
+    display: none;
+}
+
+#sidebar.collapsed .user-info-text {
+    display: none;
+}
+
+#sidebar.collapsed .user-info {
+    justify-content: center;
+    padding: 8px;
+}
+
+#sidebar.collapsed .user-avatar {
+    margin: 0;
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px;
+    min-height: 36px;
+}
+
+#sidebar.collapsed .logout-btn {
+    display: none;
+}
+
+#sidebar.collapsed .logo-text {
+    display: none;
+}
+
+#sidebar.collapsed .logo-wrap {
+    justify-content: center;
+    padding: 0 16px;
+}
+
+#sidebar.collapsed .collapse-btn i {
+    transform: rotate(180deg);
+}
+
+#sidebar.collapsed .collapse-btn-text {
+    display: none;
+}
+
+#sidebar.collapsed .contact-card-text {
+    display: none;
+}
+
+#sidebar.collapsed .contact-card {
+    padding: 12px;
+    background: transparent;
+    border: none;
+}
+
+#sidebar.collapsed .contact-card-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+#sidebar.collapsed .contact-icon {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px;
+    min-height: 40px;
+}
+
+.collapse-btn i {
+    transition: transform 0.3s ease;
+}
