@@ -1,4 +1,4 @@
-# Vision - 快速开始指南
+# RedNote AI Panel - 快速开始指南
 
 ## 🎯 5 分钟快速部署
 
@@ -13,19 +13,19 @@
 1. **下载项目**
 
 ```bash
-git clone https://github.com/AoTian233/Vision.git
-cd Vision
+git clone https://github.com/AoTian233/rednote-ai-panel.git
+cd rednote-ai-panel
 ```
 
 2. **创建数据库**
 
 ```sql
-CREATE DATABASE vision CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE rednote_ai_panel CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 
 3. **配置 Web 服务器**
 
-将网站根目录指向 Vision 项目目录。
+将网站根目录指向 `rednote-ai-panel` 项目目录。
 
 4. **访问安装向导**
 
@@ -98,8 +98,8 @@ UPDATE admins SET password = '$2y$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68L
 
 ## 💬 获取帮助
 
-- [提交 Issue](https://github.com/AoTian233/Vision/issues)
-- [查看文档](https://github.com/AoTian233/Vision/wiki)
+- [提交 Issue](https://github.com/AoTian233/rednote-ai-panel/issues)
+- [查看文档](https://github.com/AoTian233/rednote-ai-panel/wiki)
 
 ## ⭐ 支持项目
 

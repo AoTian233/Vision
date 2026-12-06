@@ -1,4 +1,4 @@
-# Vision
+# RedNote AI Panel
 
 一个基于 PHP 的多功能用户管理与 AI 内容创作平台，集成了小红书 AI 分镜脚本生成、AI 图片生成等功能。
 
@@ -27,14 +27,14 @@
 1. **克隆项目**
 
 ```bash
-git clone https://github.com/AoTian233/Vision.git
-cd Vision
+git clone https://github.com/AoTian233/rednote-ai-panel.git
+cd rednote-ai-panel
 ```
 
 2. **创建数据库**
 
 ```sql
-CREATE DATABASE vision CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE rednote_ai_panel CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 
 3. **配置 Web 服务器**
@@ -64,8 +64,8 @@ CREATE DATABASE vision CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 1. **克隆项目**
 
 ```bash
-git clone https://github.com/AoTian233/Vision.git
-cd Vision
+git clone https://github.com/AoTian233/rednote-ai-panel.git
+cd rednote-ai-panel
 ```
 
 2. **导入数据库**
@@ -88,7 +88,7 @@ define('DB_NAME', 'your_database');
 define('DB_USER', 'your_username');
 define('DB_PASS', 'your_password');
 define('SITE_URL', 'http://your-domain.com/');
-define('SITE_NAME', 'Vision');
+define('SITE_NAME', 'RedNote AI Panel');
 ```
 
 4. **创建安装锁文件**
@@ -119,7 +119,7 @@ chmod -R 755 sanyue/uploads/
 server {
     listen 80;
     server_name your-domain.com;
-    root /path/to/Vision;
+    root /path/to/rednote-ai-panel;
     index index.php;
 
     location / {
@@ -165,7 +165,7 @@ server {
 ## 📁 项目结构
 
 ```
-Vision/
+rednote-ai-panel/
 ├── core/                 # 核心库
 │   ├── config.php        # 数据库及站点配置（不纳入版本控制）
 │   ├── config.example.php# 配置模板

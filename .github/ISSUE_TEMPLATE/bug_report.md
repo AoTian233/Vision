@@ -35,7 +35,7 @@ assignees: ''
 - PHP 版本: [例如 7.4, 8.1]
 - MySQL 版本: [例如 5.7, 8.0]
 - 浏览器: [例如 Chrome 120, Firefox 121]
-- Vision 版本: [例如 1.0.0]
+- RedNote AI Panel 版本: [例如 1.0.0]
 
 ## 错误日志
 

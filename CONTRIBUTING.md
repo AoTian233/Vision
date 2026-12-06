@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢你对 Vision 项目的关注！我们欢迎任何形式的贡献。
+感谢你对 RedNote AI Panel 项目的关注！我们欢迎任何形式的贡献。
 
 ## 如何贡献
 
@@ -31,8 +31,8 @@
 2. **克隆到本地**
 
 ```bash
-git clone https://github.com/AoTian233/Vision.git
-cd Vision
+git clone https://github.com/AoTian233/rednote-ai-panel.git
+cd rednote-ai-panel
 ```
 
 3. **创建分支**
